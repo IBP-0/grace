@@ -5,6 +5,7 @@
 /emojic-ai/*
 !/emojic-ai/🥗🍴/
 /emojic-ai/🥗🍴/🥗
+!/README.md
 
 .DS_Store
 *.o
