@@ -1,0 +1,8 @@
+/*
+!/.gitignore
+!/emojic-ai/
+!/grace-c/
+
+.DS_Store
+*.o
+*.zip
