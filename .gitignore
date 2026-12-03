@@ -2,6 +2,9 @@
 !/.gitignore
 !/emojic-ai/
 !/grace-c/
+/emojic-ai/*
+!/emojic-ai/🥗🍴/
+/emojic-ai/🥗🍴/🥗
 
 .DS_Store
 *.o
